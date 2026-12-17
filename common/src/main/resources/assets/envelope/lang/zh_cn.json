@@ -11,13 +11,15 @@
   "block.envelope.crimson_pigeonhole": "绯红木鸽舍",
   "block.envelope.warped_pigeonhole": "诡异木鸽舍",
 
-  "block_type.envelope.pigeonhole": "%s木鸽舍",
-
-  "block.envelope.mailbox": "邮箱",
+  "block.envelope.letter": "信件",
+  "block.envelope.tattered_letter": "破损信件",
+  "block.envelope.service_letter": "服务信件",
   "block.envelope.paper_box": "纸箱",
   "block.envelope.package": "包裹",
   "block.envelope.sealed_package": "密封包裹",
-  "block.envelope.letter": "信件",
+  "block.envelope.mailbox": "邮箱",
+
+  "block_type.envelope.pigeonhole": "%s木鸽舍",
 
   "item.envelope.oak_pigeonhole": "橡木鸽舍",
   "item.envelope.spruce_pigeonhole": "云杉木鸽舍",
@@ -34,167 +36,51 @@
   "item.envelope.letter_and_quill": "信件与羽毛笔",
   "item.envelope.letter": "信件",
   "item.envelope.sealed_letter": "密封信件",
-
+  "item.envelope.tattered_letter": "破损信件",
+  "item.envelope.sealed_tattered_letter": "密封破损信件",
+  "item.envelope.service_letter": "服务信件",
+  "item.envelope.sealed_service_letter": "密封服务信件",
+  "item.envelope.sealed_service_letter.name": "密封的 %s",
   "item.envelope.paper_box": "纸箱",
   "item.envelope.package": "包裹",
   "item.envelope.sealed_package": "密封包裹",
-
   "item.envelope.payback_box": "回寄箱",
   "item.envelope.payback_package": "回寄包裹",
-
   "item.envelope.address_tag": "地址标签",
   "item.envelope.payback_tag": "回寄标签",
-
-  "item.envelope.seal_stamp": "蜡封印章",
-
   "item.envelope.mailbox": "邮箱",
-
   "item.envelope.pigeon_spawn_egg": "鸽子刷怪蛋",
   "item.envelope.charred_pigeon_spawn_egg": "焦黑鸽子刷怪蛋",
-
   "item.envelope.lost_mail": "遗失的邮件",
 
-  "container.envelope.mailbox": "邮箱",
-  "container.envelope.payback_tag": "回寄",
+  "item.envelope.seal_stamp": "蜡封印章",
+  "item.envelope.white_seal_stamp": "白色蜡封印章",
+  "item.envelope.light_gray_seal_stamp": "浅灰色蜡封印章",
+  "item.envelope.gray_seal_stamp": "灰色蜡封印章",
+  "item.envelope.black_seal_stamp": "黑色蜡封印章",
+  "item.envelope.brown_seal_stamp": "棕色蜡封印章",
+  "item.envelope.red_seal_stamp": "红色蜡封印章",
+  "item.envelope.orange_seal_stamp": "橙色蜡封印章",
+  "item.envelope.yellow_seal_stamp": "黄色蜡封印章",
+  "item.envelope.lime_seal_stamp": "黄绿色蜡封印章",
+  "item.envelope.green_seal_stamp": "绿色蜡封印章",
+  "item.envelope.cyan_seal_stamp": "青色蜡封印章",
+  "item.envelope.light_blue_seal_stamp": "浅蓝色蜡封印章",
+  "item.envelope.blue_seal_stamp": "蓝色蜡封印章",
+  "item.envelope.purple_seal_stamp": "紫色蜡封印章",
+  "item.envelope.magenta_seal_stamp": "品红色蜡封印章",
+  "item.envelope.pink_seal_stamp": "粉色蜡封印章",
+  "item.envelope.soulbound_seal_stamp": "魂缚蜡封印章",
+  "item.envelope.soulbound_seal_stamp.error.in_creative_mode": "未创建魂缚封蜡锁。创造模式玩家没有灵魂。",
 
-  "gui.envelope.mailbox_address.rename_warning.inbox": "§6• 邮箱中的邮件将被丢弃在地上。",
-  "gui.envelope.mailbox_address.rename_warning.traveling": "§6• 正在寄往原地址的邮件将被退回。",
+  "item_group.envelope.envelope": "信封",
 
-  "envelope.letter_and_quill.fold_button": "折叠",
-  "envelope.letter_and_quill.fold_warning": "注意！信件折叠后将无法再编辑。",
-
-  "gui.envelope.packing.pack": "打包",
-  "gui.envelope.packing.preset_address": "地址",
-  "gui.envelope.packing.preset_address.will_apply": "打包时将使用一个地址标签",
-  "gui.envelope.packing.preset_address.no_address_tag": "没有可用的地址标签",
-
-  "gui.envelope.address_tag.title": "地址",
-
-  "gui.envelope.mailbox_choose_address.title": "邮箱地址",
-  "gui.envelope.mailbox_change_address.title": "邮箱地址",
-
-  "gui.envelope.mailbox.inbox": "收件箱",
-  "gui.envelope.mailbox.send": "发送",
-  "gui.envelope.mailbox.empty": "空",
-
-  "error.envelope.address.id_cannot_be_empty": "地址不能为空",
-  "error.envelope.address.id_too_long": "地址过长",
-  "error.envelope.address.id_contains_invalid_chars": "地址包含无效字符",
-  "error.envelope.address.taken": "该地址已被占用",
-  "error.envelope.address.not_enough_xp_levels": "经验等级不足",
+  "envelope.filled_map.collapsed_mail_hub": "废弃邮政枢纽探险地图",
 
   "entity.envelope.pigeon": "鸽子",
   "entity.envelope.charred_pigeon": "焦黑鸽子",
+  "entity.envelope.courier_bat": "蝙蝠",
 
-  "gui.envelope.confirm": "确认",
-  "gui.envelope.cancel": "取消",
-
-  "gui.envelope.mailbox.mail.tooltip.sender": "§7来自：%s",
-  "gui.envelope.mailbox.mail.tooltip.age": "§7收到于：§c%s §f前",
-  "gui.envelope.mailbox.mail.tooltip.status": "§7状态：%s",
-
-  "gui.envelope.time.past": "%s前",
-
-  "gui.envelope.mail.returned": "已退回",
-
-  "gui.exposure.mailbox.address_box.title": "地址",
-
-  "gui.envelope.mailbox.address": "设为默认地址",
-  "gui.envelope.mailbox.address.tooltip": "§7寄到您名下的邮件将被投递到此邮箱",
-  "gui.envelope.mailbox.address.default": "默认地址",
-  "gui.envelope.mailbox.address.default.tooltip": "§7寄到您名下的邮件将被投递到此邮箱",
-
-  "gui.envelope.mailbox.mail.tooltip.new_mail": "新邮件到达",
-  "gui.envelope.mailbox.mail.tooltip.new_mail.click_to_refresh": "§8[§7点击§8]查看",
-
-  "gui.envelope.mail.sender": "发件人",
-  "gui.envelope.mail.recipient": "收件人",
-  "gui.envelope.mail.from": "来自",
-
-  "gui.envelope.delivery_log": "§7投递日志",
-  "gui.envelope.delivery_log.record.sent": " §7来自 %s %s",
-  "gui.envelope.delivery_log.record.arrived": " §7已到达 %s %s",
-  "gui.envelope.delivery_log.record.returned": " §7已退回：%s",
-  "gui.envelope.delivery_log.record.message": " %s",
-
-
-  "gui.envelope.delivery_log.message.unable_to_reach": "无法送达",
-  "gui.envelope.delivery_log.message.recipient_unknown": "收件人未知",
-  "gui.envelope.delivery_log.message.recipient_not_found": "未找到收件人",
-  "gui.envelope.delivery_log.message.recipient_inbox_is_full": "收件人的收件箱已满",
-  "gui.envelope.delivery_log.message.rejected": "被拒收",
-
-  "gui.envelope.delivery_log.message.payback_fulfilled": "回寄已完成",
-  "gui.envelope.delivery_log.message.payback.subject_not_found": "回寄对象未找到",
-  "gui.envelope.delivery_log.message.payback.is_not_valid": "回寄无效",
-  "gui.envelope.delivery_log.message.payback.expired": "回寄请求已过期",
-  "gui.envelope.delivery_log.message.payback.canceled": "回寄请求已取消",
-
-  "gui.envelope.delivery_log.message.crafting.unable_to_process": "无法处理",
-  "gui.envelope.delivery_log.message.crafting.unprocessed_items": "未处理的物品",
-
-  "gui.envelope.time.remaining": "剩余：",
-  "gui.envelope.time.years": "%s年",
-  "gui.envelope.time.months": "%s月",
-  "gui.envelope.time.weeks": "%s周",
-  "gui.envelope.time.days": "%s天",
-  "gui.envelope.time.hours": "%s时",
-  "gui.envelope.time.minutes": "%s分",
-  "gui.envelope.time.seconds": "%s秒",
-  "gui.envelope.time.less_than_one_hour": "<1时",
-  "gui.envelope.time.less_than_one_minute": "<1分",
-  "gui.envelope.time.less_than_one_second": "<1秒",
-
-  "gui.envelope.formatting.aqua": "青色",
-  "gui.envelope.formatting.black": "黑色",
-  "gui.envelope.formatting.blue": "蓝色",
-  "gui.envelope.formatting.bold": "粗体",
-  "gui.envelope.formatting.dark_aqua": "深青色",
-  "gui.envelope.formatting.dark_blue": "深蓝色",
-  "gui.envelope.formatting.dark_gray": "深灰色",
-  "gui.envelope.formatting.dark_green": "深绿色",
-  "gui.envelope.formatting.dark_purple": "深紫色",
-  "gui.envelope.formatting.dark_red": "深红色",
-  "gui.envelope.formatting.gold": "金色",
-  "gui.envelope.formatting.gray": "灰色",
-  "gui.envelope.formatting.green": "绿色",
-  "gui.envelope.formatting.italic": "斜体",
-  "gui.envelope.formatting.light_purple": "浅紫色",
-  "gui.envelope.formatting.obfuscated": "混淆",
-  "gui.envelope.formatting.red": "红色",
-  "gui.envelope.formatting.reset": "重置",
-  "gui.envelope.formatting.strikethrough": "删除线",
-  "gui.envelope.formatting.underline": "下划线",
-  "gui.envelope.formatting.white": "白色",
-  "gui.envelope.formatting.yellow": "黄色",
-
-  "address.envelope.mail_service": "邮政服务",
-  "address.envelope.automated_supply_service": "自动补给服务",
-  "address.envelope.equine_assurance_bureau": "马匹保障局",
-  "address.envelope.unknown": "未知",
-
-  "address_type.envelope.block": "方块",
-  "address_type.envelope.player": "玩家",
-  "address_type.envelope.service": "服务",
-  "address_type.envelope.custom": "地址",
-  "address_type.envelope.unknown": "未知",
-
-  "subtitles.envelope.paper.crackle": "纸张窸窣声",
-  "subtitles.envelope.paper.tear": "纸张撕裂声",
-
-  "subtitles.envelope.entity.pigeon.ambient": "鸽子：咕咕叫",
-  "subtitles.envelope.entity.pigeon.death": "鸽子：死亡",
-  "subtitles.envelope.entity.pigeon.eats": "鸽子：进食",
-  "subtitles.envelope.entity.pigeon.fly": "鸽子：扑翼",
-  "subtitles.envelope.entity.pigeon.hurts": "鸽子：受伤",
-  
-  "subtitles.envelope.entity.charred_pigeon.ambient": "焦黑鸽子：咕咕叫",
-  "subtitles.envelope.entity.charred_pigeon.death": "焦黑鸽子：死亡",
-  "subtitles.envelope.entity.charred_pigeon.fly": "焦黑鸽子：扑翼",
-  "subtitles.envelope.entity.charred_pigeon.hurts": "焦黑鸽子：受伤",
-
-  "subtitles.envelope.entity.villager.throw_pigeon_food": "村民：抛撒鸽粮",
-  
   "letter.envelope.courier_death_notice.name": "信使死亡通知",
   "letter.envelope.courier_death_notice.title": "     信使死亡通知\n\n",
   "letter.envelope.courier_death_notice.inform_0": "  我们遗憾地通知您，%s",
@@ -235,6 +121,31 @@
   "letter.envelope.broadcast_report.error_no_message": "未提供适合广播的消息。操作未执行。",
   "letter.envelope.broadcast_report.error_no_recipients": "没有可广播的收件人。操作未执行。",
 
+  "letter.envelope.cloud_depository.deposit_report.name": "存入报告",
+  "letter.envelope.cloud_depository.deposit_report.message": "        存入报告\n\n%s 已被接收，并将被安全保管，直到签发 %s。\n\n存储状态：%s\n\n感谢您选择我们的服务。\n\n云端存储库",
+  "letter.envelope.cloud_depository.deposit_report.item": "物品",
+
+  "letter.envelope.cloud_depository.status_report.name": "状态报告",
+  "letter.envelope.cloud_depository.status_report.message": "         状态报告\n\n账户：%s\n存储：%s\n\n%s%s\n\n云端存储库",
+  "letter.envelope.cloud_depository.status_report.indexable_none": "存储中没有可索引物品。",
+  "letter.envelope.cloud_depository.status_report.indexable_items": "存储中可索引物品：%s。\n包括：%s",
+  "letter.envelope.cloud_depository.status_report.expansion": "\n\n需要更多空间？可将容量扩展至 %s 格。",
+
+  "letter.envelope.cloud_depository.expansion_report.name": "扩容报告",
+  "letter.envelope.cloud_depository.expansion_report.message": "         扩容报告\n\n账户：%s\n\n存储容量已扩展 %s，总计 %s。%s\n\n感谢您选择我们的服务。\n\n云端存储库",
+  "letter.envelope.cloud_depository.expansion_report.further_expansion": "\n可继续扩展至 %s。",
+
+  "letter.envelope.cloud_depository.withdrawal_request.name": "取件请求",
+  "letter.envelope.cloud_depository.withdrawal_request.message": "      取件请求\n\n  请从我账户的存储中取出一件物品，并作为本信的回信寄回。\n\n  谢谢。",
+
+  "letter.envelope.cloud_depository.status_request.name": "状态请求",
+  "letter.envelope.cloud_depository.status_request.message": "        状态请求\n\n  请为我的账户生成一份状态报告，并作为本信的回信寄回。\n\n  谢谢。",
+
+  "letter.envelope.cloud_depository.expansion_request.name": "扩容请求",
+  "letter.envelope.cloud_depository.expansion_request.message": "     扩容请求\n\n  请为我的账户增加额外的物品栏位。\n\n  谢谢。",
+
+  "letter.envelope.cloud_depository.stored_item.name": "已存储物品",
+
   "letter.envelope.equine_assurance_notice.name": "马匹保障通知",
   "letter.envelope.equine_assurance_notice.body": "我们一直在尝试联系您关于您马匹的延长保障事宜。\n\n缺乏保障可能导致意外事故，包括您的坐骑完全损失。\n\n要获得完整的保障套餐，请发送给我们：%s。\n\n请尽快行动，保障您坐骑的未来！",
 
@@ -249,7 +160,7 @@
   "letter.envelope.collapsed_mail_hub.common_5": "           我们的农场\n\n  好消息！经过数月的努力，我们的农场终于开始步入正轨。一切似乎都进展顺利，订单也开始增加了！\n\n  没有你的帮助，我们无法做到这一点。我们会准备一些肉寄给你。\n\n  谢谢你！",
   "letter.envelope.collapsed_mail_hub.common_6": "           垃圾邮件\n\n  你收到过那些垃圾邮件吗？我上一次收到的好像是关于什么马的东西之类的。我甚至没读完就把它扔进垃圾桶了！\n\n  再来一封那种东西，我发誓我要把我的邮箱砸成两半！",
   "letter.envelope.collapsed_mail_hub.common_7": "       供应服务\n\n  你应该试试他们最近推出的 %s。非常方便！\n\n  我只是希望他们能增加更多商品。\n\n  也许有一天我们连市场都不需要了？坐在家里就能买卖所有东西！这不是梦想中的生活吗？",
-  
+
   "letter.envelope.collapsed_mail_hub.nether_1": "         地底的财富\n\n  正如我所希望的，研究传送门完全值得！你一定会震惊另一边隐藏着多少资源，而我们甚至还只是探索了冰山一角！\n\n  我这里还有一些建造传送门剩下的材料。我会尽快寄过去。快点，别让其他人抢走了！",
   "letter.envelope.collapsed_mail_hub.nether_2": "       宝藏在等待！\n\n  那个地方简直无法想象！\n我就知道在传送门上投入这么多资金一定会有回报——事实也确实如此！\n\n  我寄了一些建造传送门剩下的材料给你。\n\n  尽快加入我们吧。那里有太多东西了，你会大吃一惊的！",
   "letter.envelope.collapsed_mail_hub.nether_3": "        我们会发财的！\n\n  我成功偷偷溜进了他们建造的传送门。那里……那里甚至比我们想象的还要好！这里有大量黄金和其他珍宝！我们发财了！\n\n  带上你手头上多余的黑曜石。正如我们尝试的那样，框架确实是由它构成的，但我猜问题在于尺寸？我们必须尽快继续工作。",
@@ -258,7 +169,7 @@
   "letter.envelope.collapsed_mail_hub.nether_6": "   扩展可能性\n\n  他们向我展示了他们的传送门，并希望我们将服务扩展到另一边。要我说，这是个愚蠢的想法。从我看到的情况来看，那里的环境并不适合运输。\n\n  但我们没有太多选择。如果没有他们的投资，我们甚至无法维持现有业务。希望一切顺利吧……",
   "letter.envelope.collapsed_mail_hub.nether_7": "     关于传送门\n\n  你见过那些传送门吗？它现在可是非常热门的东西。所有人都想从中分一杯羹。\n\n  这让我感到担忧……我们甚至不知道它是否安全！谁知道里面隐藏着什么无法想象的危险？\n\n  我们应该小心一点……",
   "letter.envelope.collapsed_mail_hub.nether_8": "    令人担忧的发现\n\n  我成功获得了一份来自传送门另一侧的样本。经过整整一周的分析——结果并不乐观：\n\n[ 36% | 22% | 17% | 16% | 9% ]\n\n  找到负责这次探险的人，把这些数据交给他们。他们必须立即停止行动。希望现在还不算太晚……",
-  
+
   "letter.envelope.collapsed_mail_hub.dock_note.name.note": "邮件中转记录",
   "letter.envelope.collapsed_mail_hub.dock_note.name.status": "邮件中转状态",
   "letter.envelope.collapsed_mail_hub.dock_note_1": "     给工程师：\n\n  船员报告指出，出现了突然下降高度，随后恢复至指定高度的情况。\n\n  怀疑原因是推进器。\n\n  请检查并根据需要更换。",
@@ -283,77 +194,40 @@
 
   "letter.envelope.mail_service.signature": "邮政服务",
 
+  "service_letter_meaning.envelope.mail_service.broadcast_report": "广播报告",
+  "service_letter_meaning.envelope.mail_service.payback_request_cancel_report": "回寄请求取消报告",
+
+  "service_letter_meaning.envelope.cloud_depository.withdrawal_request": "取件请求",
+  "service_letter_meaning.envelope.cloud_depository.status_request": "状态请求",
+  "service_letter_meaning.envelope.cloud_depository.expansion_request": "扩容请求",
+
+  "service_letter_meaning.envelope.cloud_depository.status_report": "状态报告",
+  "service_letter_meaning.envelope.cloud_depository.deposit_report": "存入报告",
+  "service_letter_meaning.envelope.cloud_depository.expansion_report": "扩容报告",
+
   "package.envelope.canceled_payback_request.name": "已取消的回寄请求",
 
-  "envelope.configuration.misc": "杂项",
-  "envelope.configuration.pigeon": "鸽子",
-  "envelope.configuration.charred_pigeon": "焦黑鸽子",
-  "envelope.configuration.delivery": "投递",
-  "envelope.configuration.hunted_by_fox": "会被狐狸猎杀",
-  "envelope.configuration.spawns_naturally": "自然生成",
-  "envelope.configuration.travel_duration_distance_cap": "旅行时间距离上限",
-  "envelope.configuration.debug_mode": "调试模式",
-  "envelope.configuration.courier_travel_speed": "信使旅行速度",
-  "envelope.configuration.default_distance": "默认距离",
-  "envelope.configuration.pause": "暂停",
-  "envelope.configuration.integration": "整合",
-  "envelope.configuration.jei": "JEI",
-  "envelope.configuration.payback": "回寄",
-  "envelope.configuration.debug": "调试",
-  "envelope.configuration.spawns_in_village": "在村庄中生成",
-  "envelope.configuration.min_ticks_outside_pigeonhole": "鸽舍外最短停留时间",
-  "envelope.configuration.hunted_by_ocelot": "会被豹猫猎杀",
-  "envelope.configuration.address_experience_levels_cost": "地址经验等级花费",
-  "envelope.configuration.waste_level_increase_chance_after_delivery": "投递后废物增加概率",
-  "envelope.configuration.mailbox": "邮箱",
-  "envelope.configuration.min_ticks_inside_pigeonhole": "鸽舍内最短停留时间",
-  "envelope.configuration.waste_level_increase_chance": "废物增加概率",
-  "envelope.configuration.payback_timeout_minutes": "回寄超时（分钟）",
-  "envelope.configuration.hunted_by_cat": "会被猫猎杀",
-  "envelope.configuration.damage_evasion_chance_while_delivering": "投递时躲避伤害概率",
-  "envelope.configuration.letter": "信件",
-  "envelope.configuration.dispenser_waste_scooping": "发射器废物清理",
-  "envelope.configuration.pigeonhole": "鸽舍",
-  "envelope.configuration.ticks_tired_after_delivery": "投递后疲劳时间",
-  "envelope.configuration.package": "包裹",
-  "envelope.configuration.paper_box_return_chance": "纸箱回收概率",
-  "envelope.configuration.payback_box_return_chance": "回寄箱回收概率",
-  "envelope.configuration.spawning_respects_domobspawning_rule": "生成遵循'doMobSpawning'规则",
-  "envelope.configuration.sneak_quick_unpack": "蹲下快速拆包",
-  "envelope.configuration.service_address_ingredient": "邮政服务配方",
-  "envelope.configuration.request_duration_medium": "请求时间 - 中等",
-  "envelope.configuration.request_duration_short": "请求时间 - 短",
-  "envelope.configuration.request_duration_long": "请求时间 - 长",
-  "envelope.configuration.service_addresses": "服务地址",
-  "envelope.configuration.notice_sending_enabled": "通知：启用",
-  "envelope.configuration.equine_assurance_bureau": "马匹保障局",
-  "envelope.configuration.villager_feeding_pigeons": "村民喂鸽子",
-  "envelope.configuration.villager_feeding_pigeons_only_nitwits": "村民喂鸽子：仅限笨蛋村民",
-  "envelope.configuration.eats_seeds": "食用种子",
-  "envelope.configuration.fox_tattering": "狐狸破坏",
-  "envelope.configuration.convert_into_charred": "转变为焦黑形态",
-  "envelope.configuration.convert_into_charred_ticks": "转变为焦黑形态所需刻数",
-  "envelope.configuration.convert_into_regular": "恢复为普通形态",
-  "envelope.configuration.convert_into_regular_ticks": "恢复为普通形态所需刻数",
-  "envelope.configuration.mail_chance": "邮件概率",
-  "envelope.configuration.archimedes_chance": "阿基米德概率",
-  "envelope.configuration.burning": "燃烧",
-  "envelope.configuration.loot": "战利品",
-  "envelope.configuration.ignite_seconds": "点燃时长（秒）",
+  "address_type.envelope.block": "方块",
+  "address_type.envelope.player": "玩家",
+  "address_type.envelope.service": "服务",
+  "address_type.envelope.custom": "地址",
+  "address_type.envelope.unknown": "未知",
 
+  "address.envelope.mail_service": "邮政服务",
+  "address.envelope.automated_supply_service": "自动补给服务",
+  "address.envelope.cloud_depository": "云端存储库",
+  "address.envelope.equine_assurance_bureau": "马匹保障局",
+  "address.envelope.unknown": "未知",
+
+  "container.envelope.mailbox": "邮箱",
+  "container.envelope.payback_tag": "回寄",
   "container.envelope.package.contents_unknown": "内容物未知",
 
-  "envelope.jei.category.mailing": "邮寄",
+  "envelope.letter_and_quill.fold_button": "折叠",
+  "envelope.letter_and_quill.fold_warning": "注意！信件折叠后将无法再编辑。",
 
-  "envelope.empty_tag": "空标签",
-
-  "gui.envelope.payback.expired": "已过期",
-
-  "gui.envelope.payback_tag.duration_short": "时间：短",
-  "gui.envelope.payback_tag.duration_medium": "时间：中等",
-  "gui.envelope.payback_tag.duration_long": "时间：长",
-
-  "gui.envelope.payback_tag.tooltip.scroll": "§8[§7滚动§8]更改数量",
+  "recipe.envelope.mailing.mail_service.letter_broadcasting.info": "将信件的副本发送给所有拥有默认邮箱的玩家",
+  "recipe.envelope.mailing.mail_service.payback_cancelling.info": "取消并退回最近一封带回寄请求的邮件",
 
   "advancement.envelope.dirt_to_diamonds.title": "泥土变钻石",
   "advancement.envelope.dirt_to_diamonds.description": "在鸽舍废料中找到一颗钻石",
@@ -362,9 +236,11 @@
   "advancement.envelope.and_you_did_it_anyway.title": "但你还是这么干了",
   "advancement.envelope.and_you_did_it_anyway.description": "烟熏一个鸽舍",
   "advancement.envelope.foxtile_environment.title": "狐闹环境",
-  "advancement.envelope.foxtile_environment.description": "获得一封撕碎的信件",
+  "advancement.envelope.foxtile_environment.description": "获得一封破损信件",
   "advancement.envelope.overworld_wide_web.title": "主世界万维网",
   "advancement.envelope.overworld_wide_web.description": "放置一个邮箱",
+  "advancement.envelope.pigeons_and_bats.title": "鸽子与蝙蝠",
+  "advancement.envelope.pigeons_and_bats.description": "用同一个邮箱分别通过鸽子和蝙蝠投递邮件",
   "advancement.envelope.what_is_my_purpose.title": "我的目标是？",
   "advancement.envelope.what_is_my_purpose.description": "投递一个装满方块的包裹",
   "advancement.envelope.its_filthy_in_there.title": "里面脏透了",
@@ -374,10 +250,162 @@
   "advancement.envelope.system_failure.title": "系统瘫痪",
   "advancement.envelope.system_failure.description": "踏入废弃邮政枢纽",
 
+  "gui.envelope.mail_service.invalid_dimension": "邮政服务在该维度不运作。",
+  "gui.envelope.mailbox.no_mail_or_food": "没有可投递的邮件，或缺少食物。",
+  "gui.envelope.mailbox.pigeon_wrong_time": "鸽子此刻无法投递。",
+  "gui.envelope.mailbox.bat_wrong_time": "蝙蝠此刻无法投递。",
+  "gui.envelope.mailbox.bat_wrong_food": "蝙蝠不喜欢这种食物。",
+  "gui.envelope.mailbox.bat_spawn_failed": "蝙蝠未能出现。",
+
+  "gui.envelope.mailbox_address.rename_warning.inbox": "§6• 邮箱中的邮件将被丢弃在地上。",
+  "gui.envelope.mailbox_address.rename_warning.traveling": "§6• 正在寄往原地址的邮件将被退回。",
+
+  "gui.envelope.sealed_item.locked": "封蜡受神秘力量保护",
+
+  "gui.envelope.packing.pack": "打包",
+  "gui.envelope.packing.preset_address": "地址",
+  "gui.envelope.packing.preset_address.will_apply": "打包时将使用一个地址标签",
+  "gui.envelope.packing.preset_address.no_address_tag": "没有可用的地址标签",
+
+  "gui.envelope.address_tag.title": "地址",
+
+  "gui.envelope.mailbox_choose_address.title": "邮箱地址",
+  "gui.envelope.mailbox_change_address.title": "邮箱地址",
+
+  "gui.envelope.mailbox.inbox": "收件箱",
+  "gui.envelope.mailbox.send": "发送",
+  "gui.envelope.mailbox.empty": "空",
+
+  "gui.envelope.payback.expired": "已过期",
+  "gui.envelope.payback_tag.duration_short": "时间：短",
+  "gui.envelope.payback_tag.duration_medium": "时间：中等",
+  "gui.envelope.payback_tag.duration_long": "时间：长",
+  "gui.envelope.payback_tag.tooltip.scroll": "§8[§7滚动§8]更改数量",
+  "gui.envelope.payback.accepts_tag": "接受的标签：",
+
+  "gui.envelope.confirm": "确认",
+  "gui.envelope.cancel": "取消",
+
+  "gui.envelope.mailbox.mail.tooltip.sender": "§7来自：%s",
+  "gui.envelope.mailbox.mail.tooltip.age": "§7收到于：§c%s §f前",
+  "gui.envelope.mailbox.mail.tooltip.status": "§7状态：%s",
+
+  "gui.envelope.time.past": "%s前",
+
+  "gui.envelope.mail.returned": "已退回",
+
+  "gui.envelope.mailbox.address": "设为默认地址",
+  "gui.envelope.mailbox.address.tooltip": "§7寄到您名下的邮件将被投递到此邮箱",
+  "gui.envelope.mailbox.address.default": "默认地址",
+  "gui.envelope.mailbox.address.default.tooltip": "§7寄到您名下的邮件将被投递到此邮箱",
+
+  "gui.envelope.mailbox.mail.tooltip.new_mail": "新邮件到达",
+  "gui.envelope.mailbox.mail.tooltip.new_mail.click_to_refresh": "§8[§7点击§8]查看",
+
+  "gui.envelope.mail.sender": "发件人",
+  "gui.envelope.mail.recipient": "收件人",
+  "gui.envelope.mail.from": "来自：%s",
+  "gui.envelope.mail.to": "收件人：%s",
+
+  "gui.envelope.delivery_log": "§7投递日志",
+  "gui.envelope.delivery_log.record.sent": " §7来自 %s %s",
+  "gui.envelope.delivery_log.record.arrived": " §7已到达 %s %s",
+  "gui.envelope.delivery_log.record.returned": " §7已退回：%s",
+  "gui.envelope.delivery_log.record.message": " %s",
+
+  "gui.envelope.delivery_log.message.unable_to_reach": "无法送达",
+  "gui.envelope.delivery_log.message.recipient_unknown": "收件人未知",
+  "gui.envelope.delivery_log.message.recipient_not_found": "未找到收件人",
+  "gui.envelope.delivery_log.message.recipient_inbox_is_full": "收件人的收件箱已满",
+  "gui.envelope.delivery_log.message.rejected": "被拒收",
+  "gui.envelope.delivery_log.message.unavailable": "不可用",
+
+  "gui.envelope.delivery_log.message.payback_fulfilled": "回寄已完成",
+  "gui.envelope.delivery_log.message.payback.subject_not_found": "回寄对象未找到",
+  "gui.envelope.delivery_log.message.payback.is_not_valid": "回寄无效",
+  "gui.envelope.delivery_log.message.payback.expired": "回寄请求已过期",
+  "gui.envelope.delivery_log.message.payback.canceled": "回寄请求已取消",
+
+  "gui.envelope.delivery_log.message.crafting.unable_to_process": "无法处理",
+  "gui.envelope.delivery_log.message.crafting.unprocessed_items": "未处理的物品",
+
+  "gui.envelope.delivery_log.message.cloud_depository.no_identity": "无法确定身份",
+  "gui.envelope.delivery_log.message.cloud_depository.non_serviceable_identity": "身份不符合服务条件",
+  "gui.envelope.delivery_log.message.cloud_depository.storage_is_full": "存储空间已满",
+  "gui.envelope.delivery_log.message.cloud_depository.storage_is_empty": "存储空间为空",
+  "gui.envelope.delivery_log.message.cloud_depository.index_not_found": "未找到索引",
+  "gui.envelope.delivery_log.message.cloud_depository.capacity_already_at_max": "已达扩容上限",
+  "gui.envelope.delivery_log.message.cloud_depository.deposited": "已存入仓库",
+  "gui.envelope.delivery_log.message.cloud_depository.withdrawn": "已从仓库取出",
+
+  "gui.envelope.formatting.aqua": "青色",
+  "gui.envelope.formatting.black": "黑色",
+  "gui.envelope.formatting.blue": "蓝色",
+  "gui.envelope.formatting.bold": "粗体",
+  "gui.envelope.formatting.dark_aqua": "深青色",
+  "gui.envelope.formatting.dark_blue": "深蓝色",
+  "gui.envelope.formatting.dark_gray": "深灰色",
+  "gui.envelope.formatting.dark_green": "深绿色",
+  "gui.envelope.formatting.dark_purple": "深紫色",
+  "gui.envelope.formatting.dark_red": "深红色",
+  "gui.envelope.formatting.gold": "金色",
+  "gui.envelope.formatting.gray": "灰色",
+  "gui.envelope.formatting.green": "绿色",
+  "gui.envelope.formatting.italic": "斜体",
+  "gui.envelope.formatting.light_purple": "浅紫色",
+  "gui.envelope.formatting.obfuscated": "混淆",
+  "gui.envelope.formatting.red": "红色",
+  "gui.envelope.formatting.reset": "重置",
+  "gui.envelope.formatting.strikethrough": "删除线",
+  "gui.envelope.formatting.underline": "下划线",
+  "gui.envelope.formatting.white": "白色",
+  "gui.envelope.formatting.yellow": "黄色",
+
+  "error.envelope.address.id_cannot_be_empty": "地址不能为空",
+  "error.envelope.address.id_too_long": "地址过长",
+  "error.envelope.address.id_contains_invalid_chars": "地址包含无效字符",
+  "error.envelope.address.taken": "该地址已被占用",
+  "error.envelope.address.not_enough_xp_levels": "经验等级不足",
+
   "subtitles.envelope.block.pigeonhole.enter": "鸽子：进入鸽舍",
   "subtitles.envelope.block.pigeonhole.exit": "鸽子：离开鸽舍",
   "subtitles.envelope.block.pigeonhole.work": "鸽子：\"工作\"",
   "subtitles.envelope.block.pigeonhole.scoop": "铲子：铲取",
+
+  "subtitles.envelope.block.mailbox.connect": "邮箱：连接",
+  "subtitles.envelope.block.mailbox.open": "邮箱：打开",
+  "subtitles.envelope.block.mailbox.hatch_open": "邮箱舱盖：打开",
+  "subtitles.envelope.block.mailbox.hatch_close": "邮箱舱盖：关闭",
+  "subtitles.envelope.block.mailbox.mail_receive": "邮箱：收到邮件",
+
+  "subtitles.envelope.item.paper.crackle": "纸张窸窣声",
+  "subtitles.envelope.item.paper.tear": "纸张撕裂声",
+
+  "subtitles.envelope.item.package.pack": "包裹：打包",
+  "subtitles.envelope.item.tag.apply": "标签：贴上",
+  "subtitles.envelope.item.seal_stamp.apply": "蜡封印章：盖章",
+  "subtitles.envelope.item.soulbound_seal_stamp.lock": "魂缚封蜡：锁定",
+  "subtitles.envelope.item.soulbound_seal_stamp.unlock": "魂缚封蜡：解锁",
+
+  "subtitles.envelope.entity.courier.mail_pickup": "信使：取件",
+  "subtitles.envelope.entity.courier.appeared": "信使：出现",
+  "subtitles.envelope.entity.courier.disappeared": "信使：消失",
+  "subtitles.envelope.entity.courier.evade": "信使：躲避伤害",
+
+  "subtitles.envelope.entity.pigeon.ambient": "鸽子：咕咕叫",
+  "subtitles.envelope.entity.pigeon.death": "鸽子：死亡",
+  "subtitles.envelope.entity.pigeon.eats": "鸽子：进食",
+  "subtitles.envelope.entity.pigeon.fly": "鸽子：扑翼",
+  "subtitles.envelope.entity.pigeon.hurts": "鸽子：受伤",
+
+  "subtitles.envelope.entity.charred_pigeon.ambient": "焦黑鸽子：咕咕叫",
+  "subtitles.envelope.entity.charred_pigeon.death": "焦黑鸽子：死亡",
+  "subtitles.envelope.entity.charred_pigeon.fly": "焦黑鸽子：扑翼",
+  "subtitles.envelope.entity.charred_pigeon.hurts": "焦黑鸽子：受伤",
+
+  "subtitles.envelope.entity.villager.throw_pigeon_food": "村民：抛撒鸽粮",
+
+  "subtitles.envelope.generic.ignite": "物体：点燃",
 
   "stat.envelope.interact_with_mailbox": "邮箱互动次数",
   "stat.envelope.mail_deliveries": "邮件投递次数",
@@ -385,5 +413,133 @@
   "stat.envelope.seals_broken": "拆开封蜡次数",
   "stat.envelope.letters_folded": "折叠信件次数",
   "stat.envelope.packages_created": "打包包裹次数",
-  "stat.envelope.packages_opened": "拆开包裹次数"
+  "stat.envelope.packages_opened": "拆开包裹次数",
+
+  "envelope.empty_tag": "空标签",
+
+  "tag.item.envelope.mailable": "可邮寄",
+  "tag.item.envelope.cannot_be_packaged": "不可打包",
+  "tag.item.envelope.pigeonholes": "鸽舍",
+  "tag.item.envelope.letters": "信件",
+  "tag.item.envelope.packages": "包裹",
+  "tag.item.envelope.seal_stamps": "蜡封印章",
+  "tag.item.envelope.regular_seal_stamps": "普通蜡封印章",
+  "tag.item.envelope.waste_scoopable": "可铲取废料",
+  "tag.item.envelope.pigeon_food": "鸽粮",
+  "tag.item.envelope.bat_food": "蝙蝠食物",
+  "tag.item.envelope.courier_food": "信使食物",
+  "tag.item.envelope.villager_feeding_pigeon_food_common": "村民投喂鸽粮：普通",
+  "tag.item.envelope.villager_feeding_pigeon_food_uncommon": "村民投喂鸽粮：罕见",
+  "tag.item.envelope.villager_feeding_pigeon_food_rare": "村民投喂鸽粮：稀有",
+
+  "envelope.jei.category.mailing": "邮寄",
+  "envelope.jei.info": "信息",
+  "envelope.jei.info.cloud_depository": "远程安全地存储物品。\n\n寄出物品以存入。\n寄出 %s 以取出。\n\n出于身份识别需要，存入物与请求都必须加盖封蜡。",
+  "envelope.jei.info.cloud_depository.withdrawal_request": "在 §4加盖封蜡§r 并寄往 %s 时——请求取出最近存入的物品。\n若已重命名，则会请求同名物品。",
+  "envelope.jei.info.cloud_depository.status_request": "在 §4加盖封蜡§r 并寄往 %s 时——请求一份存储状态报告。",
+  "envelope.jei.info.cloud_depository.expansion_request": "在 §4加盖封蜡§r 并寄往 %s 时——请求将存储容量扩展 %s 格。",
+
+  "envelope.configuration.pigeon": "鸽子",
+  "envelope.configuration.spawns_naturally": "自然生成",
+  "envelope.configuration.spawns_in_village": "在村庄中生成",
+  "envelope.configuration.min_ticks_inside_pigeonhole": "鸽舍内最短停留时间",
+  "envelope.configuration.min_ticks_outside_pigeonhole": "鸽舍外最短停留时间",
+  "envelope.configuration.eats_seeds": "食用种子",
+  "envelope.configuration.villager_feeding_pigeons": "村民喂鸽子",
+  "envelope.configuration.villager_feeding_pigeons_only_nitwits": "村民喂鸽子：仅限笨蛋村民",
+  "envelope.configuration.hunted_by_fox": "会被狐狸猎杀",
+  "envelope.configuration.hunted_by_ocelot": "会被豹猫猎杀",
+  "envelope.configuration.hunted_by_cat": "会被猫猎杀",
+  "envelope.configuration.convert_into_charred": "转变为焦黑形态",
+  "envelope.configuration.convert_into_charred_ticks": "转变为焦黑形态所需刻数",
+  "envelope.configuration.archimedes_chance": "阿基米德概率",
+  "envelope.configuration.ghost_spawn_chance": "幽灵：生成概率",
+  "envelope.configuration.ghost_on_halloween": "幽灵：仅在万圣节",
+  "envelope.configuration.delivery_travel_speed": "投递移动速度",
+  "envelope.configuration.ticks_tired_after_delivery": "投递后疲劳时间",
+
+  "envelope.configuration.charred_pigeon": "焦黑鸽子",
+  "envelope.configuration.mail_chance": "邮件概率",
+  "envelope.configuration.ignite_seconds": "点燃时长（秒）",
+  "envelope.configuration.convert_into_regular": "恢复为普通形态",
+  "envelope.configuration.convert_into_regular_ticks": "恢复为普通形态所需刻数",
+
+  "envelope.configuration.bat": "蝙蝠",
+  "envelope.configuration.employed_at_mail_service": "受雇于邮政服务",
+  "envelope.configuration.summoned_to_mailbox": "召唤至邮箱",
+  "envelope.configuration.summoned_to_mailbox_ignores_domobspawning_rule": "召唤至邮箱：忽略'doMobSpawning'规则",
+  "envelope.configuration.employ_cooldown": "雇佣冷却",
+  "envelope.configuration.employ_interval": "雇佣间隔",
+  "envelope.configuration.max_deliveries": "最大投递次数",
+
+  "envelope.configuration.pigeonhole": "鸽舍",
+  "envelope.configuration.waste_level_increase_chance": "废物增加概率",
+  "envelope.configuration.waste_level_increase_chance_after_delivery": "投递后废物增加概率",
+  "envelope.configuration.dispenser_waste_scooping": "发射器废物清理",
+
+  "envelope.configuration.mailbox": "邮箱",
+  "envelope.configuration.address_experience_levels_cost": "地址经验等级花费",
+
+  "envelope.configuration.letter": "信件",
+  "envelope.configuration.pause": "暂停",
+  "envelope.configuration.burning": "燃烧",
+  "envelope.configuration.fox_tattering": "狐狸破坏",
+
+  "envelope.configuration.package": "包裹",
+  "envelope.configuration.sneak_quick_unpack": "蹲下快速拆包",
+  "envelope.configuration.paper_box_return_chance": "纸箱回收概率",
+  "envelope.configuration.payback_box_return_chance": "回寄箱回收概率",
+
+  "envelope.configuration.seal": "封蜡",
+  "envelope.configuration.seal_remove_duration": "拆除封蜡所需时间",
+  "envelope.configuration.soulbound_seal_stamp_enabled": "魂缚蜡封印章",
+  "envelope.configuration.soulbound_seal_stamp_consumable": "魂缚蜡封印章：消耗品",
+  "envelope.configuration.soulbound_seal_stamp_creates_lock": "魂缚蜡封印章：创建锁",
+  "envelope.configuration.soulbound_seal_owner_bypasses_lock": "魂缚封蜡：所有者无视锁",
+
+  "envelope.configuration.delivery": "投递",
+  "envelope.configuration.ascend_distance": "上升距离",
+  "envelope.configuration.default_distance": "默认距离",
+  "envelope.configuration.travel_duration_distance_cap": "旅行时间距离上限",
+  "envelope.configuration.phase_duration_modifier": "阶段时长修正",
+  "envelope.configuration.spawning_ignores_domobspawning_rule": "生成忽略'doMobSpawning'规则",
+  "envelope.configuration.courier_damage_evasion_chance": "投递时躲避伤害概率",
+
+  "envelope.configuration.payback": "回寄",
+  "envelope.configuration.request_duration_short": "请求时间 - 短",
+  "envelope.configuration.request_duration_medium": "请求时间 - 中等",
+  "envelope.configuration.request_duration_long": "请求时间 - 长",
+
+  "envelope.configuration.service_addresses": "服务地址",
+
+  "envelope.configuration.mail_service": "邮政服务",
+  "envelope.configuration.courier_death_notice": "信使死亡通知",
+
+  "envelope.configuration.cloud_depository": "云端存储库",
+  "envelope.configuration.only_players": "仅限玩家",
+  "envelope.configuration.account_storage_starting_capacity": "账户存储：初始容量",
+  "envelope.configuration.account_storage_max_capacity": "账户存储：最大容量",
+  "envelope.configuration.account_storage_capacity_per_expansion": "账户存储：每次扩容容量",
+
+  "envelope.configuration.equine_assurance_bureau": "马匹保障局",
+  "envelope.configuration.notice_sending_enabled": "通知：启用",
+
+  "envelope.configuration.misc": "杂项",
+
+  "envelope.configuration.loot": "战利品",
+
+  "envelope.configuration.hide_default_seal_stamp_die_outside_of_inventory": "在物品栏外隐藏默认蜡封印模",
+
+  "envelope.configuration.integration": "整合",
+
+  "envelope.configuration.jei": "JEI",
+  "envelope.configuration.service_address_ingredient": "邮政服务配方",
+  "envelope.configuration.information": "信息",
+
+  "envelope.configuration.enabled": "已启用",
+
+  "mark_symbol.envelope.letter": "信件",
+  "mark_symbol.envelope.package": "包裹",
+  "mark_symbol.envelope.bird": "鸟",
+  "mark_symbol.envelope.bat": "蝙蝠"
 }
