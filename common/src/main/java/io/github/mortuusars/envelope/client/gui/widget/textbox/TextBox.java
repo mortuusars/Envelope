@@ -362,11 +362,12 @@ public class TextBox extends AbstractWidget {
             return true;
         }
 
-        return getEditor().keyPressed(keyCode);
+        return getEditor().keyPressed(keyCode, modifiers);
     }
 
+    @Override
     public boolean charTyped(char codePoint, int modifiers) {
-        if (isFocused() && getEditor().charTyped(codePoint)) {
+        if (isFocused() && getEditor().charTyped(codePoint, modifiers)) {
             lastActionTime = System.currentTimeMillis();
             onTextChanged().accept(getEditor().getText());
             refreshDisplayCache();

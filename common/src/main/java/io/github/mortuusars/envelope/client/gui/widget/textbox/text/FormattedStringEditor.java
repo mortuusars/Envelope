@@ -7,10 +7,10 @@ import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.StringSplitter;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.util.Mth;
 import net.minecraft.util.StringUtil;
 import org.jetbrains.annotations.Nullable;
+import org.lwjgl.glfw.GLFW;
 
 import java.util.List;
 import java.util.Objects;
@@ -178,35 +178,42 @@ public class FormattedStringEditor {
 
     // --
 
-    private boolean suppressNextCharTyped = false;
+    private static final int SHORTCUT_MODIFIER = Util.getPlatform() == Util.OS.OSX ? GLFW.GLFW_MOD_SUPER : GLFW.GLFW_MOD_CONTROL;
 
-    public boolean keyPressed(int key) {
-        if (onKeyPressed(key)) {
-            suppressNextCharTyped = true;
-            return true;
-        }
-        suppressNextCharTyped = false;
-        return false;
+    private static boolean isShortcut(int modifiers) {
+        // AltGr can report Ctrl+Alt while producing ordinary text.
+        return (modifiers & (SHORTCUT_MODIFIER | GLFW.GLFW_MOD_ALT)) == SHORTCUT_MODIFIER;
     }
 
-    private boolean onKeyPressed(int key) {
-        if (Screen.isSelectAll(key)) {
-            selectAll();
-            return true;
+    public boolean keyPressed(int key, int modifiers) {
+        boolean shift = (modifiers & GLFW.GLFW_MOD_SHIFT) != 0;
+        if (isShortcut(modifiers)) {
+            if (key == InputConstants.KEY_A && !shift) {
+                selectAll();
+                return true;
+            }
+            if (key == InputConstants.KEY_C) {
+                copy(shift);
+                return true;
+            }
+            if (key == InputConstants.KEY_V) {
+                paste(shift);
+                return true;
+            }
+            if (key == InputConstants.KEY_X) {
+                cut(shift);
+                return true;
+            }
+            if (isFormattingEnabled()) {
+                @Nullable Formatting formatting = handleFormattingKeys(key, shift);
+                if (formatting != null) {
+                    applyFormatting(formatting);
+                    return true;
+                }
+            }
         }
-        if (key == InputConstants.KEY_C && Screen.hasControlDown() && !Screen.hasAltDown()) {
-            copy(Screen.hasShiftDown());
-            return true;
-        }
-        if (key == InputConstants.KEY_V && Screen.hasControlDown() && !Screen.hasAltDown()) {
-            paste(Screen.hasShiftDown());
-            return true;
-        }
-        if (key == InputConstants.KEY_X && Screen.hasControlDown() && !Screen.hasAltDown()) {
-            cut(Screen.hasShiftDown());
-            return true;
-        }
-        CursorStep cursorStep = Screen.hasControlDown() ? CursorStep.WORD : CursorStep.CHARACTER;
+
+        CursorStep cursorStep = (modifiers & SHORTCUT_MODIFIER) != 0 ? CursorStep.WORD : CursorStep.CHARACTER;
         if (key == InputConstants.KEY_BACKSPACE) {
             removeFromCursor(-1, cursorStep);
             return true;
@@ -216,19 +223,19 @@ public class FormattedStringEditor {
             return true;
         }
         if (key == InputConstants.KEY_LEFT) {
-            moveCursorBy(-1, Screen.hasShiftDown(), cursorStep);
+            moveCursorBy(-1, shift, cursorStep);
             return true;
         }
         if (key == InputConstants.KEY_RIGHT) {
-            moveCursorBy(1, Screen.hasShiftDown(), cursorStep);
+            moveCursorBy(1, shift, cursorStep);
             return true;
         }
         if (key == InputConstants.KEY_HOME) {
-            setCursorToStart(Screen.hasShiftDown());
+            setCursorToStart(shift);
             return true;
         }
         if (key == InputConstants.KEY_END) {
-            setCursorToEnd(Screen.hasShiftDown());
+            setCursorToEnd(shift);
             return true;
         }
         if (key == InputConstants.KEY_RETURN || key == InputConstants.KEY_NUMPADENTER) {
@@ -236,19 +243,11 @@ public class FormattedStringEditor {
             return true;
         }
 
-        if (isFormattingEnabled()) {
-            @Nullable Formatting formatting = handleFormattingKeys(key);
-            if (formatting != null) {
-                applyFormatting(formatting);
-                return true;
-            }
-        }
-
         return false;
     }
 
-    protected Formatting handleFormattingKeys(int key) {
-        if (Screen.hasControlDown() && !Screen.hasShiftDown() && !Screen.hasAltDown()) {
+    protected @Nullable Formatting handleFormattingKeys(int key, boolean shift) {
+        if (!shift) {
             return switch (key) {
                 case InputConstants.KEY_1 -> Formatting.of(Formatting.Color.BLACK);
                 case InputConstants.KEY_2 -> Formatting.of(Formatting.Color.DARK_BLUE);
@@ -267,9 +266,7 @@ public class FormattedStringEditor {
                 case InputConstants.KEY_R -> Formatting.EMPTY;
                 default -> null;
             };
-        }
-
-        if (Screen.hasControlDown() && Screen.hasShiftDown() && !Screen.hasAltDown()) {
+        } else {
             return switch (key) {
                 case InputConstants.KEY_1 -> Formatting.of(Formatting.Color.DARK_GRAY);
                 case InputConstants.KEY_2 -> Formatting.of(Formatting.Color.BLUE);
@@ -282,8 +279,6 @@ public class FormattedStringEditor {
                 default -> null;
             };
         }
-
-        return null;
     }
 
     public void applyFormatting(Formatting formatting) {
@@ -305,8 +300,9 @@ public class FormattedStringEditor {
         }
     }
 
-    public boolean charTyped(char character) {
-        return !suppressNextCharTyped
+    public boolean charTyped(char character, int modifiers) {
+        // An IME can commit text without an intervening key press.
+        return !isShortcut(modifiers)
                 && StringUtil.isAllowedChatCharacter(character)
                 && insertTextAtCursor(Character.toString(character));
     }
