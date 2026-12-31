@@ -108,6 +108,7 @@ loom {
 
 shadowJar {
     exclude("architectury.common.json")
+    exclude("hotswap-agent.properties")
     configurations = [project.configurations.shadowBundle]
     archiveClassifier = 'dev-shadow'
 }

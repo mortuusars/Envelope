@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.3 - 2026-12-31
+- Fixed dropped IME characters when writing letters (PR by _myodan_)  
+- Updated localization files
+
 ## 0.8.2 - 2026-11-09
 [This version can be skipped if you don't experience any issues]
 - Added a safeguard to fix a rare crash when transitioning a courier bat to background
